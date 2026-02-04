@@ -66,3 +66,38 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+/* Default cursor (bundled asset). Adjust hotspot (x y) if needed. */
+body {
+  cursor: url('./assets/MouseCursor1.png') 16 16, auto;
+}
+
+/* While holding left mouse button anywhere */
+body.mouse-down {
+  cursor: url('./assets/MouseCursor3.png') 16 16, auto;
+}
+
+/* Hover / active states for interactable elements */
+.interactable:hover,
+[data-interactable]:hover,
+.clickable:hover,
+button:hover,
+a.interactable:hover,
+.interactable:active,
+[data-interactable]:active,
+.clickable:active,
+button:active,
+a.interactable:active {
+  cursor: url('./assets/MouseCursor3.png') 16 16, pointer;
+}
+
+/* Site-wide animated background (GIF) using bundled asset in src/assets/ */
+body {
+  background-image: url('./assets/MovingLibrary.gif');
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+/* BORDER overlay removed per user request. */
